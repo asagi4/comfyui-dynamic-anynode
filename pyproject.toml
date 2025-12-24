@@ -1,0 +1,33 @@
+[project]
+name = "comfyui-dynamic-anynode"
+description = "Dynamic All-In-One Guider/Scheduler/Sampler nodes for custom sampling" 
+version = "2.1.1"
+license = { file = "LICENSE" }
+
+requires-python = ">= 3.10"
+
+[project.urls]
+Repository = "https://github.com/asagi4/comfyui-dynamic-anynode"
+
+[tool.comfy]
+PublisherId = "asagi4"
+DisplayName = "ComfyUI Any Nodes"
+Icon = ""
+
+[tool.ty.environment]
+extra-paths = ["../.."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+# Ignore line length and let the formatter handle it
+ignore = ["E501"]
+select = [
+	"E",
+	"F",
+	"UP",
+	"B",
+	"SIM",
+	"I",
+]
